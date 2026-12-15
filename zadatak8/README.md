@@ -1,0 +1,1 @@
+Napisati program koji omogućava rad s binarnim stablom pretraživanja. Treba omogućiti unošenje novog elementa u stablo, ispis elemenata (inorder, preorder, postorder i level order), brisanje i pronalaženje nekog elementa.
